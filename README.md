@@ -1,6 +1,6 @@
 # Wundernode AI Video Workshop
 
-Eight Wundernode skills for turning product photos into video, keeping characters consistent, and editing footage with your AI assistant.
+Nine Wundernode skills for turning product photos into video, keeping characters consistent, and editing footage with your AI assistant.
 
 ## Install in Claude chat
 
@@ -13,6 +13,8 @@ Eight Wundernode skills for turning product photos into video, keeping character
 Paste this into your assistant:
 
 > Install the Wundernode workshop skills from https://github.com/WunderNode/skills and connect my Wundernode account. Follow SETUP.md in that repository. Handle the setup you can and tell me where to click if I need to sign in or approve access. Verify that Wundernode is connected before creating a project or spending credits.
+
+For camera movement, timed cuts and reveals, see the [MAGI 2 prompting skill](skills/magi-2-prompt/SKILL.md).
 
 ## Try it
 
