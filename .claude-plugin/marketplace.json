@@ -1,0 +1,13 @@
+{
+  "name": "wundernode-tools",
+  "owner": {
+    "name": "WunderNode"
+  },
+  "plugins": [
+    {
+      "name": "wundernode",
+      "source": "./",
+      "description": "Plan video ads, turn product photos into clips, create consistent characters, estimate model costs and edit footage on a WunderNode canvas."
+    }
+  ]
+}
