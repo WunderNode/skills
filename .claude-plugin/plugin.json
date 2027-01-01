@@ -1,0 +1,22 @@
+{
+  "name": "wundernode",
+  "description": "Plan video ads, turn product photos into clips, create consistent characters, estimate model costs and edit footage on a WunderNode canvas.",
+  "author": {
+    "name": "WunderNode"
+  },
+  "homepage": "https://www.wundernode.com/agents/",
+  "repository": "https://github.com/WunderNode/skills",
+  "keywords": [
+    "video",
+    "image",
+    "advertising",
+    "storyboard",
+    "creative production"
+  ],
+  "mcpServers": {
+    "wundernode": {
+      "type": "http",
+      "url": "https://app.wundernode.com/api/mcp"
+    }
+  }
+}
