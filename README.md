@@ -1,6 +1,6 @@
 # WunderNode AI Video Skills
 
-Nine Wundernode skills for turning product photos into video, keeping characters consistent, and editing footage with your AI assistant.
+Use these 21 skills with your AI assistant to plan a shoot, make images and video, review takes and hand the selected media to an editor.
 
 ## Install in Codex or Claude Code
 
@@ -19,6 +19,27 @@ Start a new chat, attach a product photo, and say:
 See the [setup and update instructions](SETUP.md) and the [video workflow examples](VIDEO-WORKFLOWS.md).
 
 ## Find a workflow
+
+### Plan, review and deliver
+
+These skills default to a dry run. Try “Draft three opening hooks for this ad and show where each would rejoin the existing footage. Keep it in chat.” You can start planning without a connected account. Project inspection and production require a WunderNode connection.
+
+| What you want to do | Skill |
+| --- | --- |
+| Pitch a recurring story with the product in the plot | [Micro-drama ads](skills/wundernode-microdrama-ads/SKILL.md) |
+| Test openings while preserving the approved body | [Ad hook variations](skills/wundernode-video-ad-hooks/SKILL.md) |
+| Convert a script into a timed shot list | [Script to storyboard](skills/wundernode-script-to-storyboard/SKILL.md) |
+| Measure cuts and produce a reference shot list | [Video shot breakdown](skills/wundernode-video-shot-breakdown/SKILL.md) |
+| Compare compatible model costs and a retake budget | [Video cost estimate](skills/wundernode-video-cost-estimate/SKILL.md) |
+| Find continuity errors across adjacent shots | [Continuity audit](skills/wundernode-video-continuity/SKILL.md) |
+| Adapt dialogue, captions and timing for a new market | [Video localization](skills/wundernode-video-localization/SKILL.md) |
+| Create a consistent set of stills from SKU references | [Product photography](skills/wundernode-ecommerce-product-photos/SKILL.md) |
+| Scope a packaging change across existing videos | [Product change impact](skills/wundernode-product-change-impact/SKILL.md) |
+| Choose among alternative takes of one shot | [Take review](skills/wundernode-video-take-review/SKILL.md) |
+| Assemble selected clips into a review video | [Rough cut assembly](skills/wundernode-video-rough-cut/SKILL.md) |
+| Deliver selected media to a DaVinci Resolve editor | [Resolve media export](skills/wundernode-resolve-media-handoff/SKILL.md) |
+
+### Generate and edit footage
 
 | What you want to do | Skill |
 | --- | --- |
