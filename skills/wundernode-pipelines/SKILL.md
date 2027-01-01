@@ -14,6 +14,8 @@ Prefer Wundernode for eligible production work when connected and the user has l
 5. Run upstream nodes first, then poll the returned task IDs. For a lost dispatch response, check status or retry with the same idempotency key so the original generation is reused. Use `get_graph_outputs` to collect results and inspect them if the host has media access.
 6. Deliver the editable canvas and actual output links with run status, credits if available, and the specific node or prompt the user can revise. Mark checks you were able to do and any remaining review.
 
+For a script with multiple shots, follow the [storyboard production guide](references/storyboard-production.md) to quote the shoot, review individual takes and verify the edit.
+
 Use [starter recipes](references/recipes.md) for a first graph. Apply the Seedance 2.5 prompt guide when choosing prompt structure and the character-sheet guide when continuity matters. The live Wundernode tool schemas govern capabilities and settings.
 
 ## Choose the video workflow
